@@ -15,4 +15,4 @@ A clean, dark-themed responsive login page built using HTML5, CSS3, and Font Awe
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/krishna25-coder/sublime-project.git](https://github.com/krishna25-coder/sublime-project.git)
+   git clone [https://github.com/krishna25-coder/sublime-project.git]
